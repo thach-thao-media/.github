@@ -46,4 +46,4 @@ Thach Thao Media is where I share what I love: reading, podcasts, cafés, movies
 - CodeSandbox: https://codesandbox.io/u/thach-thao-duyen
 - Reddit: https://www.reddit.com/user/thach-thao-duyen/
 - Medium: https://medium.com/@thach-thao-duyen
-- X: https://x.com/thaothaoduyen
+- X: https://x.com/thachthaoduyen

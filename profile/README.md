@@ -32,3 +32,13 @@ Thach Thao Media is where I share what I love: reading, podcasts, cafés, movies
 > — Small progress every day makes a big difference over time.
 
 📬 Contact: thach.thao@muse.ai
+
+
+## 🌐 Live profile
+- GitHub Pages: https://thach-thao-media.github.io/profile-site/
+- Netlify: https://thach-thao-media.netlify.app
+- Cloudflare Pages: https://thach-thao-media.pages.dev
+
+
+
+

@@ -31,7 +31,7 @@ Thach Thao Media is where I share what I love: reading, podcasts, cafés, movies
 > "Chỉ cần mỗi ngày tiến bộ một chút, tương lai sẽ khác biệt rất nhiều."
 > — Small progress every day makes a big difference over time.
 
-📬 Contact: thach.thao@muse.ai
+📬 Contact: thach.thao [at] muse [dot] ai
 
 
 ## 🌐 Live profile
